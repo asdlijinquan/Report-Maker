@@ -1,0 +1,24 @@
+{
+  "event_name": "2026-5月-APT-C-09（摩诃草）攻击事件",
+  "department": "网络事业部",
+  "owner": "XXX",
+  "reviewer": "YYY",
+  "complete_date": "2026/6/5",
+  "event_time": "2026/5/18",
+  "event_type": "APT攻击",
+  "event_source": "外部威胁情报、平台告警、NetFlow、DNS解析与通联关系分析",
+  "prior_scenario": "仿冒域名、疑似 C2 通信",
+  "posterior_scenario": "APT 相关攻击基础设施活动",
+  "confidence": "中高置信度",
+  "attribution_subject": "APT-C-09（摩诃草）",
+  "summary": "此处填写事件概述、发现时间、初始线索、扩展过程和影响范围。",
+  "threat_background": "此处填写公开威胁情报背景、攻击组织别名、目标行业和典型手法。",
+  "key_findings": [
+    "此处填写关键发现 1。",
+    "此处填写关键发现 2。"
+  ],
+  "conclusion": "此处填写归因结论，并说明置信度与证据限制。",
+  "references": [
+    "此处填写参考来源 URL 或报告名称。"
+  ]
+}
